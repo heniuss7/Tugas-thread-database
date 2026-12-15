@@ -33,5 +33,6 @@ Karena itu alurnya:
 
 ## Screenshot
 ![Tampilan awal](Screenshot%202026-12-16%20005212.png)
-![Saat Saving](screenshots/saving.png)
-![Setelah simpan](screenshots/setelah-simpan.png)
+![Saat Saving](Screenshot%202026-12-16%20005310.png)
+![Setelah simpan](Screenshot%202026-12-16%20005326.png)
+![Tampilan Setelah simpan di Database](Screenshot%202026-12-16%20005402.png)
