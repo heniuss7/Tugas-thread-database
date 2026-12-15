@@ -38,18 +38,18 @@ Karena itu alurnya:
 
 ## Screenshot
 
-##TAMPILAN AWAL
+TAMPILAN AWAL 
 
 ![Tampilan awal](Screenshot%202026-12-16%20005212.png)
 
-##TAMPILAN SAAT MENYIMPAN DATA
+TAMPILAN SAAT MENYIMPAN DATA
 
 ![Saat Saving](Screenshot%202026-12-16%20005310.png)
 
-##TAMPILAN SETELAH BERHASIL
+TAMPILAN SETELAH BERHASIL
 
 ![Setelah simpan](Screenshot%202026-12-16%20005326.png)
 
-##TAMPILAN DI DATABASE
+TAMPILAN DI DATABASE
 
 ![Tampilan Setelah simpan di Database](Screenshot%202026-12-16%20005402.png)
