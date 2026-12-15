@@ -1,7 +1,12 @@
 # CRUD Menu Kopi Kenangan (Java Thread + Database)
 
-**NIM  :** HENI PATUN PIDANI
-**Nama :** F1D02510009
+## Identitas Mahasiswa
+
+| Informasi | Keterangan |
+| --- | --- |
+| NAMA | Heni Patun Pidani |
+| NIM | F1D02510009 |
+| Mata Kuliah | Pemrograman Berorientasi Objek (PBO) |
 
 Latihan materi Thread dan Database pada Java. Program berupa aplikasi GUI (Swing) untuk
 menambah, melihat, mengubah, dan menghapus data tabel `menu` pada database `kopikenangan`.
@@ -32,7 +37,11 @@ Karena itu alurnya:
 (`Thread.sleep(1500)` hanya agar tulisan "Saving..." terlihat saat screenshot.)
 
 ## Screenshot
+TAMPILAN AWAL
 ![Tampilan awal](Screenshot%202026-12-16%20005212.png)
+TAMPILAN SAAT MENYIMPAN DATA
 ![Saat Saving](Screenshot%202026-12-16%20005310.png)
+TAMPILAN SETELAH BERHASIL
 ![Setelah simpan](Screenshot%202026-12-16%20005326.png)
+TAMPILAN DI DATABASE
 ![Tampilan Setelah simpan di Database](Screenshot%202026-12-16%20005402.png)
