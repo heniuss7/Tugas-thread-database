@@ -32,6 +32,6 @@ Karena itu alurnya:
 (`Thread.sleep(1500)` hanya agar tulisan "Saving..." terlihat saat screenshot.)
 
 ## Screenshot
-![Tampilan awal](screenshots/tampilan-awal.png)
+![Tampilan awal](Screenshot 2026-12-16 005212.png)
 ![Saat Saving](screenshots/saving.png)
 ![Setelah simpan](screenshots/setelah-simpan.png)
